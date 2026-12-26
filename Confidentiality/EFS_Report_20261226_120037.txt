@@ -1,0 +1,29 @@
+============================================================
+EFS SECURITY VERIFICATION REPORT
+============================================================
+
+Project: Epitome Clinic
+Computer: RAMATU
+User: PC
+Date: Sat 12/26/2026
+Time: 12:00:37.91
+
+---------------- VAULT DETAILS ----------------
+Vault Location: C:\Users\PC\Desktop\SecureVault
+Test File: Test.txt
+
+---------------- ENCRYPTION -------------------
+Encryption Status: VERIFIED
+Algorithm:  AES
+Key Length: 256 bits
+
+---------------- CERTIFICATES ----------------
+EFS Certificate: Not detected
+Recovery Certificate: Certificate thumbprint: 3683 276D 4120 3226 0F6A 9E5E 78C9 2040 8087 A0F6 
+
+---------------- FINAL RESULT -----------------
+Overall Status: SUCCESSFUL
+Recovery Test: NOT PERFORMED
+
+Detailed Log: C:\Users\PC\Desktop\SecureVault_Logs\EFS_Log_20261226_120037.txt
+============================================================
