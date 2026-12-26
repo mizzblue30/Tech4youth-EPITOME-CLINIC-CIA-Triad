@@ -1,0 +1,44 @@
+[Sat 12/26/2026 12:00:37.44] ============================================================
+[Sat 12/26/2026 12:00:37.45] EFS VAULT AUTOMATION - EXECUTION LOG
+[Sat 12/26/2026 12:00:37.47] ============================================================
+[Sat 12/26/2026 12:00:37.48] Computer: RAMATU
+[Sat 12/26/2026 12:00:37.50] User: PC
+[Sat 12/26/2026 12:00:37.51] Date: Sat 12/26/2026
+[Sat 12/26/2026 12:00:37.52] Time: 12:00:37.51
+[Sat 12/26/2026 12:00:37.54] Vault: C:\Users\PC\Desktop\SecureVault
+[Sat 12/26/2026 12:00:37.55] 
+[Sat 12/26/2026 12:00:37.56] SUCCESS: Vault directory available.
+[Sat 12/26/2026 12:00:37.59] Enabling EFS encryption...
+
+ Setting the directory C:\Users\PC\Desktop\SecureVault to encrypt new files [OK]
+
+ Encrypting files in C:\Users\PC\Desktop\SecureVault\
+
+
+1 file(s) [or directorie(s)] within 2 directorie(s) were encrypted.
+
+[Sat 12/26/2026 12:00:37.64] EFS encryption command completed.
+
+ Listing C:\Users\PC\Desktop\SecureVault\
+ New files added to this directory will be encrypted.
+
+E Test.txt
+  Compatibility Level:
+    Windows XP/Server 2003
+
+  Users who can decrypt:
+    RAMATU\PC [PC(PC@RAMATU)]
+    Certificate thumbprint: F535 0531 90C5 EB9C 02DF 8311 A9FA 02AD BF39 BF69 
+
+  Recovery Certificates:
+    PC(PC@RAMATU)
+    Certificate thumbprint: 3683 276D 4120 3226 0F6A 9E5E 78C9 2040 8087 A0F6 
+
+  Key Information:
+    Algorithm: AES
+    Key Length: 256
+    Key Entropy: 256
+
+[Sat 12/26/2026 12:00:37.75] SUCCESS: Test file encryption confirmed.
+[Sat 12/26/2026 12:00:37.92] Summary report generated: C:\Users\PC\Desktop\SecureVault_Reports\EFS_Report_20261226_120037.txt
+[Sat 12/26/2026 12:00:37.94] OVERALL STATUS: SUCCESSFUL
